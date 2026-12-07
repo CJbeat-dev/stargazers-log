@@ -1,0 +1,2 @@
+# stargazers-log
+Markierte Repositorys
